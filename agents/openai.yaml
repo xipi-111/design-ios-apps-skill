@@ -1,0 +1,4 @@
+interface:
+  display_name: "iOS App Design Studio"
+  short_description: "20-style iOS product design, research, rendering, and QA"
+  default_prompt: "Use $design-ios-apps to choose a fitting style from the 20-system atlas, design a polished iOS product, and validate it."

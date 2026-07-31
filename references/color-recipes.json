@@ -1,0 +1,286 @@
+{
+  "version": 1,
+  "basis": "Synthesized from measured Dribbble reference palettes. Studio names are provenance only; recipes are original systems, not copies.",
+  "profiles": [
+    {
+      "style_id": "precision-product-grid",
+      "model": "cool-neutral instrument with cobalt signal",
+      "max_single_field_pct": 48,
+      "roles": [
+        {"name": "cool field", "hex": "#F2F5F3", "area_pct": 48},
+        {"name": "data wash", "hex": "#DCE7E3", "area_pct": 20},
+        {"name": "deep ink", "hex": "#153C36", "area_pct": 18},
+        {"name": "trusted signal", "hex": "#2B65D9", "area_pct": 8},
+        {"name": "exception", "hex": "#E86C4B", "area_pct": 6}
+      ],
+      "adjacency_rule": "Cobalt touches only answer modules or selected data; coral touches only exceptions.",
+      "reference_logic": "Phenomenon-style pale blue hierarchy plus Oripio-style colored neutral, with more midtone area than a white dashboard."
+    },
+    {
+      "style_id": "pastel-modular-utility",
+      "model": "balanced cool-warm pastel families",
+      "max_single_field_pct": 34,
+      "roles": [
+        {"name": "warm paper", "hex": "#F5F0EC", "area_pct": 34},
+        {"name": "dusty blue", "hex": "#AFC6CB", "area_pct": 24},
+        {"name": "blush", "hex": "#F6B4C1", "area_pct": 16},
+        {"name": "soft lilac", "hex": "#D7C5E8", "area_pct": 14},
+        {"name": "mint", "hex": "#A9D8C2", "area_pct": 12}
+      ],
+      "adjacency_rule": "Every pastel owns a stable utility family; no white card may float on another white field.",
+      "reference_logic": "Paperpillar measured balance: cool pastel mass is paired with a smaller warm pink family rather than scattered pale accents."
+    },
+    {
+      "style_id": "neon-startup-clarity",
+      "model": "dark anchor with complementary acid and violet",
+      "max_single_field_pct": 30,
+      "roles": [
+        {"name": "dark plum", "hex": "#151218", "area_pct": 30},
+        {"name": "acid action", "hex": "#D9F243", "area_pct": 23},
+        {"name": "violet field", "hex": "#6F2BBE", "area_pct": 16},
+        {"name": "warm neutral", "hex": "#F2F0EA", "area_pct": 23},
+        {"name": "magenta bridge", "hex": "#E064C5", "area_pct": 8}
+      ],
+      "adjacency_rule": "Acid meets dark plum for action; violet and magenta carry evidence, never primary CTA.",
+      "reference_logic": "Ramotion measured complementary construction: high-chroma yellow-green and purple are stabilized by dark plum."
+    },
+    {
+      "style_id": "flat-character-narrative",
+      "model": "warm stage with blue character and coral action",
+      "max_single_field_pct": 40,
+      "roles": [
+        {"name": "warm stage", "hex": "#F5EFE3", "area_pct": 40},
+        {"name": "character blue", "hex": "#5E95DA", "area_pct": 22},
+        {"name": "action coral", "hex": "#EE6A57", "area_pct": 14},
+        {"name": "reward gold", "hex": "#F1C24F", "area_pct": 12},
+        {"name": "story ink", "hex": "#253248", "area_pct": 12}
+      ],
+      "adjacency_rule": "Blue belongs to the character/state, coral to the next action, gold only to earned feedback.",
+      "reference_logic": "Raises character and action fields above the previous near-white-dominant baseline."
+    },
+    {
+      "style_id": "tactile-storybook",
+      "model": "earthy complementary environment",
+      "max_single_field_pct": 30,
+      "roles": [
+        {"name": "parchment", "hex": "#E8DCC5", "area_pct": 30},
+        {"name": "night ink", "hex": "#263235", "area_pct": 24},
+        {"name": "hearth rust", "hex": "#A95A3A", "area_pct": 18},
+        {"name": "moss", "hex": "#64724B", "area_pct": 16},
+        {"name": "light paper", "hex": "#F4EDDE", "area_pct": 12}
+      ],
+      "adjacency_rule": "Rust and moss meet only inside authored scenes; utility copy stays on parchment or night ink.",
+      "reference_logic": "Paperpillar Pilates measured earthy balance: warm darks, terracotta, olive, and tan occupy meaningful fields."
+    },
+    {
+      "style_id": "chromatic-geometry",
+      "model": "four categorical color fields",
+      "max_single_field_pct": 28,
+      "roles": [
+        {"name": "warm utility", "hex": "#F7EFE8", "area_pct": 28},
+        {"name": "orange category", "hex": "#F9660D", "area_pct": 24},
+        {"name": "blue category", "hex": "#2157D4", "area_pct": 18},
+        {"name": "violet category", "hex": "#6B43C8", "area_pct": 16},
+        {"name": "mint category", "hex": "#55C99B", "area_pct": 14}
+      ],
+      "adjacency_rule": "Selected category may grow past its budget only as neighboring labeled fields compress proportionally.",
+      "reference_logic": "Color is structural area, not a white interface with colorful chips."
+    },
+    {
+      "style_id": "bold-conversion-cards",
+      "model": "warm offer with two complementary proof families",
+      "max_single_field_pct": 30,
+      "roles": [
+        {"name": "cream shell", "hex": "#F6EEE5", "area_pct": 30},
+        {"name": "tomato offer", "hex": "#D9321D", "area_pct": 28},
+        {"name": "butter proof", "hex": "#F0C63E", "area_pct": 18},
+        {"name": "cobalt proof", "hex": "#265BCB", "area_pct": 14},
+        {"name": "transaction ink", "hex": "#231D1B", "area_pct": 10}
+      ],
+      "adjacency_rule": "Tomato owns commitment; yellow and blue prove value and must never duplicate the primary CTA.",
+      "reference_logic": "Area hierarchy mirrors one-main/two-supporting conversion architecture."
+    },
+    {
+      "style_id": "sculpted-3d-utility",
+      "model": "material neutral with temperature counterpoint",
+      "max_single_field_pct": 38,
+      "roles": [
+        {"name": "stone field", "hex": "#D9D3C9", "area_pct": 38},
+        {"name": "warm highlight", "hex": "#E66D5A", "area_pct": 17},
+        {"name": "cool idle", "hex": "#597EA6", "area_pct": 15},
+        {"name": "lit surface", "hex": "#F2EEE8", "area_pct": 18},
+        {"name": "charcoal", "hex": "#3D3936", "area_pct": 12}
+      ],
+      "adjacency_rule": "Warm and cool colors belong to physical state on the object; controls repeat them only as redundant labels.",
+      "reference_logic": "Midtone stone and object material prevent the common white-background product-render look."
+    },
+    {
+      "style_id": "motion-led-controls",
+      "model": "restrained neutral with state colors",
+      "max_single_field_pct": 50,
+      "roles": [
+        {"name": "quiet field", "hex": "#F4F6F4", "area_pct": 50},
+        {"name": "ready ink", "hex": "#15181B", "area_pct": 22},
+        {"name": "active blue", "hex": "#2C72E8", "area_pct": 14},
+        {"name": "success green", "hex": "#39A65B", "area_pct": 8},
+        {"name": "rest line", "hex": "#CED7D2", "area_pct": 6}
+      ],
+      "adjacency_rule": "Only the transforming control may own active blue or success green; the rest of the screen remains quiet.",
+      "reference_logic": "An achromatic exception is allowed because motion is the authored mechanism, but the neutral field is capped."
+    },
+    {
+      "style_id": "kinetic-mono-editorial",
+      "model": "monochrome stage with one signal",
+      "max_single_field_pct": 48,
+      "roles": [
+        {"name": "warm white", "hex": "#F2EFEA", "area_pct": 48},
+        {"name": "black stage", "hex": "#111113", "area_pct": 32},
+        {"name": "acid signal", "hex": "#D9F141", "area_pct": 12},
+        {"name": "utility gray", "hex": "#6B6D72", "area_pct": 8}
+      ],
+      "adjacency_rule": "Acid appears on the transforming focal element only; black and white create the editorial crop.",
+      "reference_logic": "High contrast and negative space remain intentional rather than default white UI."
+    },
+    {
+      "style_id": "photo-editorial-journey",
+      "model": "image-derived cool field with warm subject signal",
+      "max_single_field_pct": 29,
+      "roles": [
+        {"name": "photographic content", "hex": "#718899", "area_pct": 29},
+        {"name": "sea shadow", "hex": "#17304A", "area_pct": 25},
+        {"name": "paper", "hex": "#F2EDE4", "area_pct": 20},
+        {"name": "mist blue", "hex": "#7A98A8", "area_pct": 18},
+        {"name": "subject signal", "hex": "#C95332", "area_pct": 8}
+      ],
+      "adjacency_rule": "The warm signal must come from a persistent subject in the image; controls stay sea-shadow or paper.",
+      "reference_logic": "Treats photography as a measured color field rather than adding unrelated UI accents."
+    },
+    {
+      "style_id": "brand-system-precision",
+      "model": "violet brand ladder on navy and bone",
+      "max_single_field_pct": 38,
+      "roles": [
+        {"name": "bone shell", "hex": "#F6F3ED", "area_pct": 38},
+        {"name": "navy structure", "hex": "#17203B", "area_pct": 22},
+        {"name": "brand violet", "hex": "#6041D8", "area_pct": 20},
+        {"name": "violet bridge", "hex": "#B6A7DC", "area_pct": 12},
+        {"name": "warning coral", "hex": "#E2604D", "area_pct": 8}
+      ],
+      "adjacency_rule": "The brand primitive uses the violet ladder; coral is forbidden except for warnings.",
+      "reference_logic": "Adds a real midtone bridge so the brand is more than white plus one saturated button."
+    },
+    {
+      "style_id": "dark-tactile-luxury",
+      "model": "layered near-black with restrained metal and jewel",
+      "max_single_field_pct": 44,
+      "roles": [
+        {"name": "black leather", "hex": "#0B0B09", "area_pct": 44},
+        {"name": "smoked lacquer", "hex": "#181713", "area_pct": 25},
+        {"name": "brushed brass", "hex": "#C6A56A", "area_pct": 16},
+        {"name": "deep emerald", "hex": "#123A31", "area_pct": 10},
+        {"name": "warm ivory", "hex": "#F0E7D2", "area_pct": 5}
+      ],
+      "adjacency_rule": "Brass travels only with selection; emerald appears only in confirmed state; ivory is reserved for readable content.",
+      "reference_logic": "Uses material layers and low-chroma separation instead of generic pure-black plus gold."
+    },
+    {
+      "style_id": "calm-saas-instrument",
+      "model": "pale blue instrument with semantic exception/recovery",
+      "max_single_field_pct": 42,
+      "roles": [
+        {"name": "cloud field", "hex": "#F0F4F7", "area_pct": 42},
+        {"name": "blue wash", "hex": "#D5E0E8", "area_pct": 22},
+        {"name": "trusted navy", "hex": "#17365E", "area_pct": 16},
+        {"name": "exception amber", "hex": "#E6A23C", "area_pct": 10},
+        {"name": "recovery green", "hex": "#4D9360", "area_pct": 10}
+      ],
+      "adjacency_rule": "Blue wash separates information layers; amber and green appear only beside explicit exception or recovery text.",
+      "reference_logic": "Phenomenon measured light-blue mass replaces empty white while preserving a calm professional range."
+    },
+    {
+      "style_id": "cinematic-spatial-tech",
+      "model": "night environment with warm system signal",
+      "max_single_field_pct": 45,
+      "roles": [
+        {"name": "night field", "hex": "#07111C", "area_pct": 45},
+        {"name": "spatial blue", "hex": "#102A3D", "area_pct": 25},
+        {"name": "system coral", "hex": "#E16045", "area_pct": 12},
+        {"name": "atmosphere", "hex": "#76A7BA", "area_pct": 10},
+        {"name": "cool copy", "hex": "#D9E0DE", "area_pct": 8}
+      ],
+      "adjacency_rule": "Coral must emerge from a controlled system state inside the scene; atmosphere may never reduce copy contrast.",
+      "reference_logic": "Color belongs to spatial state and controlled light rather than an overlaid UI theme."
+    },
+    {
+      "style_id": "localized-gamified-flow",
+      "model": "rice-paper field with growth and earned harvest",
+      "max_single_field_pct": 32,
+      "roles": [
+        {"name": "rice paper", "hex": "#F2EAD8", "area_pct": 32},
+        {"name": "rice green", "hex": "#567A43", "area_pct": 28},
+        {"name": "harvest gold", "hex": "#D7B64A", "area_pct": 14},
+        {"name": "young leaf", "hex": "#A8B989", "area_pct": 16},
+        {"name": "money warning", "hex": "#A44A36", "area_pct": 10}
+      ],
+      "adjacency_rule": "Gold appears only on earned growth after a real transfer; clay red appears only with cost, risk, or insufficient balance.",
+      "reference_logic": "The progress metaphor owns real field area instead of sitting as a small green illustration on white."
+    },
+    {
+      "style_id": "analog-texture-craft",
+      "model": "warm black and paper with rust authorship",
+      "max_single_field_pct": 32,
+      "roles": [
+        {"name": "warm black", "hex": "#100E0C", "area_pct": 32},
+        {"name": "uncoated paper", "hex": "#E8DFD0", "area_pct": 30},
+        {"name": "rust stamp", "hex": "#A33E25", "area_pct": 16},
+        {"name": "olive mark", "hex": "#59603F", "area_pct": 12},
+        {"name": "coffee brown", "hex": "#6D3E2D", "area_pct": 10}
+      ],
+      "adjacency_rule": "Rust records authorship, olive records tasting values, and texture never crosses small-copy fields.",
+      "reference_logic": "Paperpillar Pilates and tubik show that earthy systems distribute color across material families, not sepia overlays."
+    },
+    {
+      "style_id": "quiet-media-immersion",
+      "model": "artwork-derived night blue with one warm subject",
+      "max_single_field_pct": 35,
+      "roles": [
+        {"name": "night chrome", "hex": "#101922", "area_pct": 35},
+        {"name": "artwork lake", "hex": "#1C3243", "area_pct": 25},
+        {"name": "active blue", "hex": "#6D96AD", "area_pct": 15},
+        {"name": "fog copy", "hex": "#E1E5E1", "area_pct": 17},
+        {"name": "subject amber", "hex": "#D89D4B", "area_pct": 8}
+      ],
+      "adjacency_rule": "Amber belongs to the persistent media subject; playback uses the cooler blue ladder.",
+      "reference_logic": "Media color occupies the environment while native controls remain stable."
+    },
+    {
+      "style_id": "playful-3d-commerce",
+      "model": "bright object family on a colored neutral",
+      "max_single_field_pct": 30,
+      "roles": [
+        {"name": "pale lilac field", "hex": "#EBE6F4", "area_pct": 30},
+        {"name": "coral object", "hex": "#EC745C", "area_pct": 24},
+        {"name": "violet action", "hex": "#6B4BBF", "area_pct": 18},
+        {"name": "yellow variant", "hex": "#F4C94D", "area_pct": 16},
+        {"name": "mint variant", "hex": "#9FD1B8", "area_pct": 12}
+      ],
+      "adjacency_rule": "Object variants own large visual fields; transaction controls use only violet and dark ink.",
+      "reference_logic": "Corrects the previous 67% pale field by letting the object and variant family occupy the composition."
+    },
+    {
+      "style_id": "soft-fintech-confidence",
+      "model": "colored neutral with acid financial signal",
+      "max_single_field_pct": 38,
+      "roles": [
+        {"name": "cool shell", "hex": "#EFF0F2", "area_pct": 38},
+        {"name": "warm white", "hex": "#FDFDF7", "area_pct": 22},
+        {"name": "sage field", "hex": "#CEDACB", "area_pct": 16},
+        {"name": "deep green", "hex": "#526453", "area_pct": 12},
+        {"name": "acid gain", "hex": "#E3F959", "area_pct": 7},
+        {"name": "coral warning", "hex": "#FD6A4B", "area_pct": 5}
+      ],
+      "adjacency_rule": "Acid appears only on gain or next action, coral only on warning; sage bridges the neutral shell and deep green.",
+      "reference_logic": "Measured from the Oripio finance family, then synthesized into an original semantic recipe with a stricter signal budget."
+    }
+  ]
+}
